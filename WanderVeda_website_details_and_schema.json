@@ -1,0 +1,221 @@
+{
+  "website": {
+    "name": "WanderVeda",
+    "tagline": "Thoughtful journeys. Beautiful places.",
+    "description": "Travel inspiration, destination guides and sample itineraries for memorable journeys.",
+    "language": "en",
+    "domainPlaceholder": "https://www.yourdomain.com",
+    "socialImage": {
+      "path": "/assets/og-wanderveda.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "alt": "WanderVeda travel inspiration"
+    }
+  },
+  "seo": {
+    "robots": "index, follow, max-image-preview:large",
+    "openGraph": {
+      "type": "website",
+      "siteName": "WanderVeda",
+      "image": "/assets/og-wanderveda.jpg"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "/assets/og-wanderveda.jpg"
+    },
+    "schemaOrg": {
+      "@context": "https://schema.org",
+      "@type": "TravelAgency",
+      "name": "WanderVeda",
+      "description": "Travel inspiration, destination guides and sample itineraries for memorable journeys.",
+      "url": "https://www.yourdomain.com/",
+      "logo": "https://www.yourdomain.com/assets/og-wanderveda.jpg"
+    }
+  },
+  "pages": [
+    {
+      "slug": "index.html",
+      "name": "Home",
+      "title": "WanderVeda | Thoughtful Travel & Beautiful Journeys",
+      "description": "Discover inspiring destinations, thoughtfully planned travel packages and memorable journeys with WanderVeda.",
+      "keywords": [
+        "travel",
+        "travel destinations",
+        "holiday packages",
+        "India travel",
+        "travel inspiration"
+      ],
+      "canonical": "https://www.yourdomain.com/index.html"
+    },
+    {
+      "slug": "destinations.html",
+      "name": "Destinations",
+      "title": "Travel Destinations | Explore Places with WanderVeda",
+      "description": "Explore travel destinations including Kerala, Rajasthan, Himachal Pradesh, Goa, Kashmir and Tamil Nadu with WanderVeda.",
+      "keywords": [
+        "travel destinations",
+        "Kerala tourism",
+        "Rajasthan travel",
+        "Himachal travel",
+        "Goa holiday",
+        "Kashmir travel"
+      ],
+      "canonical": "https://www.yourdomain.com/destinations.html"
+    },
+    {
+      "slug": "packages.html",
+      "name": "Packages",
+      "title": "Travel Packages & Sample Itineraries | WanderVeda",
+      "description": "Browse sample travel itineraries for Kerala, Rajasthan and Himachal Pradesh. Plan a journey that matches your interests and pace.",
+      "keywords": [
+        "travel packages",
+        "holiday itinerary",
+        "Kerala tour",
+        "Rajasthan tour",
+        "Himachal package"
+      ],
+      "canonical": "https://www.yourdomain.com/packages.html"
+    },
+    {
+      "slug": "about.html",
+      "name": "About",
+      "title": "About WanderVeda | Our Approach to Thoughtful Travel",
+      "description": "Learn about WanderVeda and our approach to travel inspiration, flexible itineraries and meaningful destination discovery.",
+      "keywords": [
+        "about WanderVeda",
+        "thoughtful travel",
+        "travel inspiration"
+      ],
+      "canonical": "https://www.yourdomain.com/about.html"
+    },
+    {
+      "slug": "gallery.html",
+      "name": "Gallery",
+      "title": "Travel Gallery | WanderVeda Destination Inspiration",
+      "description": "Browse travel photography and visual inspiration for mountains, beaches, heritage destinations and scenic escapes.",
+      "keywords": [
+        "travel gallery",
+        "travel photography",
+        "destination images",
+        "travel inspiration"
+      ],
+      "canonical": "https://www.yourdomain.com/gallery.html"
+    },
+    {
+      "slug": "contact.html",
+      "name": "Contact",
+      "title": "Contact WanderVeda | Start Planning Your Trip",
+      "description": "Contact WanderVeda with your travel ideas, preferred destination and trip requirements to start planning a memorable journey.",
+      "keywords": [
+        "contact WanderVeda",
+        "plan a trip",
+        "travel enquiry"
+      ],
+      "canonical": "https://www.yourdomain.com/contact.html"
+    }
+  ],
+  "destinations": [
+    {
+      "id": "kerala",
+      "name": "Kerala",
+      "region": "south",
+      "category": "Nature",
+      "summary": "Backwaters, tea gardens and tropical landscapes."
+    },
+    {
+      "id": "rajasthan",
+      "name": "Rajasthan",
+      "region": "north",
+      "category": "Heritage",
+      "summary": "Historic forts, colourful markets and desert landscapes."
+    },
+    {
+      "id": "himachal",
+      "name": "Himachal Pradesh",
+      "region": "himalaya",
+      "category": "Mountains",
+      "summary": "Mountain villages, pine forests and scenic valleys."
+    },
+    {
+      "id": "goa",
+      "name": "Goa",
+      "region": "west",
+      "category": "Coast",
+      "summary": "Beaches, coastal culture and relaxed days."
+    },
+    {
+      "id": "kashmir",
+      "name": "Kashmir",
+      "region": "north",
+      "category": "Valleys",
+      "summary": "Alpine lakes, gardens and mountain scenery."
+    },
+    {
+      "id": "tamil-nadu",
+      "name": "Tamil Nadu",
+      "region": "south",
+      "category": "Culture",
+      "summary": "Temples, food traditions, hill stations and coastal heritage."
+    }
+  ],
+  "samplePackages": [
+    {
+      "id": "kerala-slow-escape",
+      "name": "Kerala slow escape",
+      "destination": "Kerala",
+      "suggestedDuration": "3–5 days",
+      "category": "Nature & relaxation",
+      "highlights": [
+        "Alleppey backwater experience",
+        "Munnar scenic viewpoints",
+        "Local food and culture"
+      ],
+      "price": null,
+      "priceStatus": "Not provided; request a current quote"
+    },
+    {
+      "id": "royal-rajasthan-trail",
+      "name": "Royal Rajasthan trail",
+      "destination": "Rajasthan",
+      "suggestedDuration": "5–7 days",
+      "category": "Culture & heritage",
+      "highlights": [
+        "Jaipur heritage highlights",
+        "Jodhpur old city walk",
+        "Local crafts and cuisine"
+      ],
+      "price": null,
+      "priceStatus": "Not provided; request a current quote"
+    },
+    {
+      "id": "himachal-mountain-days",
+      "name": "Himachal mountain days",
+      "destination": "Himachal Pradesh",
+      "suggestedDuration": "4–6 days",
+      "category": "Mountains & adventure",
+      "highlights": [
+        "Manali and nearby valleys",
+        "Scenic nature walks",
+        "Flexible leisure time"
+      ],
+      "price": null,
+      "priceStatus": "Not provided; request a current quote"
+    }
+  ],
+  "javascriptFeatures": {
+    "mobileNavigation": "Opens and closes the responsive navigation menu.",
+    "currentYear": "Inserts the current year into elements marked with data-year.",
+    "destinationFilter": "Filters destination cards by search text and selected region.",
+    "savedDestinations": "Stores saved destination names in browser localStorage under wanderveda-saved.",
+    "contactForm": "Displays a local demo confirmation only; it does not send or store enquiries."
+  },
+  "implementationNotes": [
+    "Replace every https://www.yourdomain.com placeholder with the real published domain.",
+    "Keep the Open Graph image publicly accessible at /assets/og-wanderveda.jpg.",
+    "The contact form requires a backend or form service to receive submissions.",
+    "The package itineraries are sample content, not confirmed travel offers.",
+    "Add JSON-LD structured data as an application/ld+json script in the relevant HTML pages.",
+    "The keywords field is informational; meta keywords are not a meaningful Google ranking factor."
+  ]
+}
